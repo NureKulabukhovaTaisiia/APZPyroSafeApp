@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_screen">20dp</dimen>
+    <dimen name="padding_screen_sm">12dp</dimen>
+    <dimen name="padding_card">16dp</dimen>
+    <dimen name="padding_card_lg">20dp</dimen>
+    <dimen name="touch_min">48dp</dimen>
+    <dimen name="corner_card">20dp</dimen>
+    <dimen name="corner_card_sm">14dp</dimen>
+    <dimen name="corner_button">14dp</dimen>
+    <dimen name="fab_margin">20dp</dimen>
+    <dimen name="list_bottom_padding">96dp</dimen>
+    <dimen name="title_hero">26sp</dimen>
+    <dimen name="title_section">18sp</dimen>
+    <dimen name="body_primary">15sp</dimen>
+    <dimen name="body_secondary">13sp</dimen>
+    <dimen name="action_button_min_height">52dp</dimen>
+</resources>

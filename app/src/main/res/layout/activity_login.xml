@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pyro_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_card_lg">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:text="Вітаємо в PyroSafe"
+            android:textAppearance="@style/TextAppearance.PyroSafe.Headline"
+            android:textSize="@dimen/title_hero" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="28dp"
+            android:text="Система пожежної безпеки"
+            android:textAppearance="@style/TextAppearance.PyroSafe.Subtitle" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.PyroSafe.Card.Form"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/padding_card_lg">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/padding_card"
+                    android:text="Вхід"
+                    android:textAppearance="@style/TextAppearance.PyroSafe.Section"
+                    android:textSize="@dimen/title_section" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Email"
+                    android:textColor="@color/pyro_cyan"
+                    android:textSize="@dimen/body_secondary"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.PyroSafe.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="@dimen/padding_card">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="example@email.com"
+                        android:inputType="textEmailAddress"
+                        android:textColor="@color/text_body" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Пароль"
+                    android:textColor="@color/pyro_cyan"
+                    android:textSize="@dimen/body_secondary"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    style="@style/Widget.PyroSafe.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:layout_marginBottom="@dimen/padding_card_lg"
+                    app:passwordToggleEnabled="true"
+                    app:passwordToggleTint="@color/pyro_cyan">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="••••••••"
+                        android:inputType="textPassword"
+                        android:textColor="@color/text_body" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <TextView
+                    android:id="@+id/tvError"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/padding_screen_sm"
+                    android:textColor="@color/danger"
+                    android:textSize="@dimen/body_secondary"
+                    android:visibility="gone" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/action_button_min_height"
+                    android:text="Увійти"
+                    android:textColor="@color/black"
+                    android:textSize="@dimen/body_primary"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/pyro_cyan" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGoRegister"
+                    style="@style/Widget.PyroSafe.Button.Outlined"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/action_button_min_height"
+                    android:layout_marginTop="@dimen/padding_screen_sm"
+                    android:text="Немає акаунту? Зареєструватися"
+                    android:textColor="@color/pyro_cyan"
+                    android:textSize="@dimen/body_secondary"
+                    app:strokeColor="@color/pyro_cyan" />
+
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="@dimen/padding_screen_sm"
+                    android:indeterminateTint="@color/pyro_cyan"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</ScrollView>

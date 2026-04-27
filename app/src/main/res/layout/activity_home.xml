@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pyro_bg">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="ifContentScrolls"
+        android:paddingBottom="@dimen/padding_screen">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/padding_screen"
+            android:paddingTop="@dimen/padding_screen_sm">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/pyro_surface_elevated"
+                app:cardCornerRadius="@dimen/corner_card"
+                app:strokeColor="@color/pyro_cyan_soft"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/touch_min"
+                    android:orientation="horizontal"
+                    android:paddingHorizontal="@dimen/padding_card"
+                    android:paddingVertical="@dimen/padding_screen_sm">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Вітаємо"
+                            android:textColor="@color/text_muted"
+                            android:textSize="@dimen/body_secondary" />
+
+                        <TextView
+                            android:id="@+id/tvUsername"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/pyro_cyan"
+                            android:textSize="@dimen/title_section"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnLogout"
+                        style="@style/Widget.PyroSafe.Button.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Вийти"
+                        android:textColor="@color/pyro_cyan"
+                        app:rippleColor="@color/pyro_cyan_soft" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/padding_card_lg"
+                android:gravity="center"
+                android:text="Панель охоронця"
+                android:textAppearance="@style/TextAppearance.PyroSafe.Headline"
+                android:textSize="@dimen/title_hero" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="@dimen/padding_card"
+                android:gravity="center"
+                android:text="PyroSafe — моніторинг зон і сенсорів"
+                android:textAppearance="@style/TextAppearance.PyroSafe.Subtitle" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdmin"
+                style="@style/Widget.PyroSafe.HomeAction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_card"
+                android:text="Адмін-панель (лише для адміністратора)"
+                android:textColor="@color/black"
+                android:visibility="gone"
+                app:backgroundTint="@color/admin_gold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_screen_sm"
+                android:text="Швидкі дії"
+                android:textAppearance="@style/TextAppearance.PyroSafe.Section" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWeeklyReport"
+                style="@style/Widget.PyroSafe.HomeAction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_screen_sm"
+                android:text="Звіт за тиждень"
+                android:textColor="@color/black"
+                app:backgroundTint="@color/pyro_cyan" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnZonesSensors"
+                style="@style/Widget.PyroSafe.HomeAction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_screen_sm"
+                android:text="Зони та сенсори"
+                android:textColor="@color/black"
+                app:backgroundTint="@color/pyro_cyan" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEvents"
+                style="@style/Widget.PyroSafe.HomeAction"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_card_lg"
+                android:text="Івенти та сценарії"
+                android:textColor="@color/black"
+                app:backgroundTint="@color/pyro_cyan" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginBottom="@dimen/padding_card"
+                android:background="@color/pyro_divider" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/padding_screen_sm"
+                android:text="Зони"
+                android:textAppearance="@style/TextAppearance.PyroSafe.Section" />
+
+            <LinearLayout
+                android:id="@+id/zonesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <TextView
+                android:id="@+id/tvZonesLoading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="@dimen/padding_card_lg"
+                android:text="Завантаження зон..."
+                android:textColor="@color/pyro_cyan"
+                android:textSize="@dimen/body_primary" />
+
+            <ProgressBar
+                android:id="@+id/progressZones"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:indeterminateTint="@color/pyro_cyan"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <TextView
+        android:id="@+id/alarmToast"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginHorizontal="@dimen/padding_screen"
+        android:layout_marginTop="@dimen/padding_screen"
+        android:background="@color/danger"
+        android:elevation="8dp"
+        android:paddingHorizontal="@dimen/padding_card_lg"
+        android:paddingVertical="@dimen/padding_card"
+        android:text="ТРИВОГА! Критичне значення на сенсорі!"
+        android:textColor="@color/white"
+        android:textSize="@dimen/body_primary"
+        android:textStyle="bold"
+        android:visibility="gone" />
+</FrameLayout>

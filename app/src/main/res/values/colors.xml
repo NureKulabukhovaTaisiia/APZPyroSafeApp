@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pyro_bg">#0a0a0a</color>
+    <color name="pyro_surface">#0d0d0d</color>
+    <color name="pyro_cyan">#00bfff</color>
+    <color name="pyro_cyan_soft">#3300bfff</color>
+    <color name="admin_gold">#ffaa00</color>
+    <color name="admin_gold_soft">#33ffaa00</color>
+    <color name="text_muted">#88dddd</color>
+    <color name="text_body">#e0e0e0</color>
+    <color name="danger">#ff5555</color>
+    <color name="success">#00ff88</color>
+    <color name="pyro_surface_elevated">#141414</color>
+    <color name="pyro_divider">#22ffffff</color>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PyroSafe" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pyro_cyan</item>
+        <item name="colorPrimaryVariant">@color/pyro_cyan</item>
+        <item name="colorOnPrimary">@color/pyro_bg</item>
+        <item name="colorSecondary">@color/success</item>
+        <item name="colorSurface">@color/pyro_surface</item>
+        <item name="android:colorBackground">@color/pyro_bg</item>
+        <item name="android:windowBackground">@color/pyro_bg</item>
+        <item name="android:statusBarColor">@color/pyro_bg</item>
+        <item name="android:navigationBarColor">@color/pyro_bg</item>
+        <item name="materialButtonStyle">@style/Widget.PyroSafe.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.PyroSafe.Button.Outlined</item>
+        <item name="extendedFloatingActionButtonStyle">@style/Widget.PyroSafe.ExtendedFab</item>
+        <item name="materialCardViewStyle">@style/Widget.PyroSafe.CardView</item>
+    </style>
+
+    <style name="Widget.PyroSafe.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/pyro_button_state</item>
+        <item name="cornerRadius">@dimen/corner_button</item>
+    </style>
+
+    <style name="Widget.PyroSafe.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/pyro_button_state</item>
+        <item name="cornerRadius">@dimen/corner_button</item>
+    </style>
+
+    <style name="Widget.PyroSafe.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:minHeight">@dimen/touch_min</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/pyro_button_state</item>
+    </style>
+
+    <style name="Widget.PyroSafe.ExtendedFab" parent="Widget.MaterialComponents.ExtendedFloatingActionButton">
+        <item name="android:stateListAnimator">@animator/pyro_fab_state</item>
+    </style>
+
+    <style name="Widget.PyroSafe.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="android:stateListAnimator">@animator/pyro_card_state</item>
+    </style>
+</resources>

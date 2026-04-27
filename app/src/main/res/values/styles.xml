@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextAppearance.PyroSafe.Headline" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/pyro_cyan</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.PyroSafe.Subtitle" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.PyroSafe.Section" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/pyro_cyan</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.PyroSafe.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/pyro_input_stroke</item>
+        <item name="hintTextColor">@color/pyro_cyan_soft</item>
+        <item name="android:textColorHint">@color/text_muted</item>
+        <item name="boxCornerRadiusTopStart">@dimen/corner_button</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/corner_button</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/corner_button</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/corner_button</item>
+    </style>
+
+    <style name="Widget.PyroSafe.Card.Form" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/pyro_surface_elevated</item>
+        <item name="cardCornerRadius">@dimen/corner_card</item>
+        <item name="cardElevation">6dp</item>
+        <item name="strokeColor">@color/pyro_cyan_soft</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.PyroSafe.HomeAction" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:minHeight">@dimen/action_button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">@dimen/body_primary</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/corner_card_sm</item>
+    </style>
+</resources>
